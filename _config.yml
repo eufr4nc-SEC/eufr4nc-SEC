@@ -1,1 +1,4 @@
-https://github.com/eufr4nc-SEC?tab=repositories
+theme: jekyll-theme-hacker
+title: eufr4nc-sec
+description: Cybersecurity research, tools, CTFs, and security write-ups by eufr4nc-sec.
+show_downloads: true
